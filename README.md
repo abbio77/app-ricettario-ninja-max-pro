@@ -1,6 +1,6 @@
 # Ricettario Max Pro
 
-App in italiano per la friggitrice ad aria Ninja Air Fryer Max Pro da 6,2 L (AF180EU): 277 ricette con foto, funzione, temperatura e minuti. Ci sono filtri per ricette veloci, facili e più elaborate, le raccolte Light e Regionali, il timer, i preferiti, le note e la lista della spesa.
+App in italiano per la friggitrice ad aria Ninja Air Fryer Max Pro da 6,2 L (AF180EU): 322 ricette con foto, funzione, temperatura e minuti. Ci sono filtri per ricette veloci, facili e più elaborate, le raccolte Light e Regionali, il timer, i preferiti, le note e la lista della spesa.
 
 ## Avvio
 
