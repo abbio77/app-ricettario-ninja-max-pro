@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><title>Ricettario Max Pro</title>
 <meta name="claude:search" content="Ricettario in italiano per la friggitrice ad aria Ninja Air Fryer Max Pro 6,2 L (AF180EU): 322 ricette con foto, funzione, temperatura e minuti, con filtri per ricette veloci, facili e più elaborate, una raccolta Light e una di piatti regionali di tutte le 20 regioni italiane. Si cerca per piatto o ingrediente, si cambiano le porzioni, si avvia il timer e si tengono preferiti, note e lista della spesa. Contiene anche le tabelle di cottura Ninja. Fascia gialla, foto grandi, pannello scuro come quello della macchina.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Lilita+One&family=Oxanium:wght@600&display=swap">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone/192.png"><link rel="apple-touch-icon" href="icone/180.png">
+<meta name="theme-color" content="#ffc91f"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ricettario">
+<link rel="stylesheet" crossorigin href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Lilita+One&family=Oxanium:wght@600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f22);--ink:light-dark(#2a1230,#f7eef5);--dim:light-dark(#6b5570,#c3adc8);--line:light-dark(#e8dfe9,#432b4a);--soft:light-dark(#f7f1f8,#2b1931);--sun:#ffc91f;--plum:#2a1230;--red:light-dark(#c8231b,#ff7a66)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -94,6 +96,7 @@ td button{border:0;border-radius:10px;background:var(--sun);color:var(--plum);fo
 summary{cursor:pointer;font-weight:800;padding:10px 0}
 @media(max-width:760px){.hero .w,.top,.two{grid-template-columns:minmax(0,1fr)}.hero .w{gap:0}.day{min-height:220px;margin-inline:clamp(-40px,-4vw,-16px)}.hero .txt{padding-bottom:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.card h3{font-size:17px}.fil .cnt{margin-left:0;width:100%}.tag{position:static;display:inline-block;margin-top:8px}nav a{padding-inline:10px}#tm .n{flex:1 0 100%;order:-1}#tm b{margin-right:auto}#to{bottom:112px}body{padding-bottom:140px}}
 @media(prefers-reduced-motion:no-preference){.card img{transition:transform .2s}.card a:hover img{transform:scale(1.015)}}
+nav{padding-top:env(safe-area-inset-top)}#tm{padding-bottom:env(safe-area-inset-bottom)}.w{padding-left:max(clamp(16px,4vw,40px),env(safe-area-inset-left));padding-right:max(clamp(16px,4vw,40px),env(safe-area-inset-right))}
 </style></head><body>
 <nav aria-label="Sezioni"><div class="w"><a href="#ricette">Ricette</a><a href="#tabelle">Tabelle</a><a href="#spesa">Spesa <span id="nsp"></span></a><a href="#guida">Guida</a></div></nav>
 <main>
@@ -312,4 +315,4 @@ async function start(d){if(d&&d.H)Object.assign(H,d.H);
  $('cred').innerHTML=R.map(r=>`<a href="${e(/^https:/.test(r.l)?r.l:'#')}">${e(r.t)}</a>: ${e(r.a)}`).join('<br>');
  sync();list();route()}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({H}));hot?.ready?hot.ready(start):start(hot?.data);
-}</script></body></html>
+}</script><script>if('serviceWorker' in navigator&&!window.claude&&(location.protocol=='https:'||location.hostname=='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>

@@ -12,11 +12,16 @@ Poi apri http://localhost:8123. Aprire `index.html` con un doppio clic non basta
 
 Fuori da Claude preferiti, note e spesa restano salvati solo nel browser in uso.
 
+## Installarla sul telefono
+
+Una volta online su un indirizzo https (per esempio con GitHub Pages), l'app si installa e si apre a schermo intero. Su iPhone: Safari, Condividi, "Aggiungi alla schermata Home". Su Android: Chrome, menu, "Installa app". Dopo la prima apertura le ricette si leggono anche senza internet; le foto si vedono se sono già state aperte.
+
 ## Contenuto
 
 - `index.html`: l'app
 - `ricette.json`: le ricette, generate dallo script (non modificarle a mano)
 - `i/`: le foto, numerate come le ricette
+- `manifest.webmanifest`, `sw.js`, `icone/`: installazione sul telefono e uso senza internet
 - `strumenti/ricette.txt`: il testo delle ricette, una per riga
 - `strumenti/foto.json`: le foto disponibili, con autore e licenza
 - `strumenti/costruisci.py`: genera `ricette.json` e scarica le foto mancanti
