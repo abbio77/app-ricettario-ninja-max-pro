@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Ricettario Max Pro</title>
+<meta name="claude:search" content="Ricettario in italiano per la friggitrice ad aria Ninja Air Fryer Max Pro 6,2 L (AF180EU): 277 ricette con foto, funzione, temperatura e minuti, con filtri per ricette veloci, facili e più elaborate, una raccolta Light e una di piatti regionali di tutte le 20 regioni italiane. Si cerca per piatto o ingrediente, si cambiano le porzioni, si avvia il timer e si tengono preferiti, note e lista della spesa. Contiene anche le tabelle di cottura Ninja. Fascia gialla, foto grandi, pannello scuro come quello della macchina.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Lilita+One&family=Oxanium:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f22);--ink:light-dark(#2a1230,#f7eef5);--dim:light-dark(#6b5570,#c3adc8);--line:light-dark(#e8dfe9,#432b4a);--soft:light-dark(#f7f1f8,#2b1931);--sun:#ffc91f;--plum:#2a1230;--red:light-dark(#c8231b,#ff7a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+h1,h2,h3{font-family:"Lilita One",Figtree,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:28px;margin:36px 0 12px}h3{font-size:20px}
+p{margin:0 0 12px;max-width:68ch}a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
+.btn{border:0;border-radius:12px;padding:10px 18px;font-weight:800;background:var(--plum);color:#fff}
+.btn.y{background:var(--sun);color:var(--plum)}
+.btn.g{background:var(--soft);color:var(--ink)}
+nav{background:var(--sun);color:var(--plum);position:sticky;top:0;z-index:5}
+nav .w{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:13px 14px 9px;font-weight:800;text-decoration:none;border-bottom:4px solid transparent}
+nav a.on{border-color:var(--plum)}
+.hero{background:var(--sun);color:var(--plum);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(20px,4vw,48px);align-items:stretch}
+.hero .txt{padding-block:clamp(22px,4vw,48px);align-self:center}
+.hero p{font-size:17px;margin:12px 0 18px}
+#q{width:100%;border:3px solid var(--plum);border-radius:14px;padding:12px 16px;background:#fff;color:var(--plum);min-height:54px}
+#q::placeholder{color:#75607a}
+.day{position:relative;min-height:300px;display:block;color:#fff;text-decoration:none;margin-right:calc(-1*max(clamp(16px,4vw,40px),(100vw - 1240px)/2 + 40px))}
+.day img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.day span{position:absolute;left:0;bottom:0;background:var(--plum);padding:12px 20px 14px;border-radius:0 16px 0 0;max-width:88%}
+.day b{display:block;font:400 24px/1.1 "Lilita One",sans-serif}
+.idea{margin-top:12px}
+.bar{padding-top:18px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 10px;margin:-4px}
+.chips button{flex:none;border:0;border-radius:99px;padding:8px 16px;background:var(--soft);font-weight:600}
+.chips button[aria-pressed=true]{background:var(--red);color:light-dark(#fff,#2a1230)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+select{min-height:44px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:var(--bg);font-size:16px;max-width:100%}
+.fil .cnt{margin-left:auto;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 20px;margin-top:18px}
+.card{position:relative}
+.card a{text-decoration:none;display:block}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block;background:var(--soft)}
+.card h3{margin:10px 0 4px}
+.card small{color:var(--dim);font-size:14.5px}
+.fav{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fffffff0;color:#c8231b;display:grid;place-items:center;padding:0}
+.fav svg{width:24px;fill:none;stroke:currentColor;stroke-width:2.2}.fav[aria-pressed=true] svg{fill:currentColor}
+.tag{position:absolute;left:10px;top:10px;background:var(--sun);color:var(--plum);font-weight:800;font-size:13px;border-radius:8px;padding:3px 9px}
+.top{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,4vw,44px);margin-top:18px;align-items:start}
+.top>img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.top h1{font-size:clamp(32px,4.4vw,46px);margin-bottom:8px}
+.panel{background:linear-gradient(#2c2830,#151217);color:#fff;border-radius:22px;padding:16px;margin:16px 0;box-shadow:inset 0 1px 0 #ffffff2e}
+.panel+.panel{margin-top:-4px}
+.fun{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;font-size:13px;text-align:center;color:#a79fad}
+.fun b{color:#17131a;background:var(--sun);border-radius:6px}
+.lv{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:4px;margin:10px 0;border:1px solid var(--line);border-radius:14px;padding:4px;width:max-content;max-width:100%}.lv button{border:0;border-radius:10px;background:none;min-height:44px;padding:6px 16px;font-weight:700}.lv button small{font-weight:400;margin-left:3px}.lv button[aria-pressed=true]{background:var(--sun);color:var(--plum)}.card .pr{display:block;margin-top:2px}.card .pr b{display:block;color:var(--ink)}
+@media(max-width:560px){.lv{width:100%;grid-template-columns:repeat(2,1fr)}}
+.fun>*{padding:4px 2px}
+.lcd{display:flex;justify-content:space-around;gap:12px;padding:14px 0 10px;font:600 clamp(34px,6vw,46px)/1 Oxanium,ui-monospace,monospace;text-align:center}
+.lcd small{display:block;font:14px/1.4 Figtree,sans-serif;color:#cbc3d0}
+.panel .btn{width:100%}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(20px,4vw,56px)}
+.step{display:flex;align-items:center;gap:6px}.step .btn{width:44px;padding:0;font-size:20px}.step b{min-width:96px;text-align:center}
+ul.ing{list-style:none;padding:0;margin:12px 0}
+.ing label{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer;min-height:44px}
+input[type=checkbox]{width:22px;height:22px;accent-color:#c8231b;flex:none;margin:1px 0 0}
+.ing input:checked+span{text-decoration:line-through;color:var(--dim)}
+ol.st{padding:0;margin:12px 0;list-style:none;counter-reset:s}
+.st li{counter-increment:s;padding:0 0 18px 50px;position:relative;font-size:17px;max-width:66ch}
+.st li:before{content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--sun);color:var(--plum);display:grid;place-items:center;font:400 18px "Lilita One",sans-serif}
+.box{background:var(--soft);border-radius:14px;padding:14px 18px;margin:12px 0}.box p:last-child{margin:0}
+textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--bg);font-size:16px}
+.note{color:var(--dim);font-size:14.5px}
+table{width:100%;border-collapse:collapse}th{text-align:left;font-size:14px;color:var(--dim)}
+td,th{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td small{display:block;color:var(--dim);font-size:14px}td:nth-child(n+2){white-space:nowrap}
+td button{border:0;border-radius:10px;background:var(--sun);color:var(--plum);font-weight:800;padding:6px 10px}
+.g6{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px 32px}
+.g6 h3{margin-bottom:4px}
+.in{border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;background:var(--bg);font-size:16px}
+.x{border:0;background:none;width:44px;font-size:22px;color:var(--dim);flex:none}
+.li{display:flex;align-items:center;border-bottom:1px solid var(--line)}.li label{flex:1;display:flex;gap:12px;padding:10px 0;cursor:pointer}.li small{display:block;color:var(--dim)}.li input:checked+span{text-decoration:line-through;color:var(--dim)}
+#tm{position:fixed;inset:auto 0 0;z-index:9;background:var(--plum);color:#fff;border-top:4px solid var(--sun)}
+#tm .w{display:flex;align-items:center;gap:8px 14px;padding-block:8px;flex-wrap:wrap}
+#tm b{font:600 30px/1 Oxanium,ui-monospace,monospace}#tm .n{flex:1 1 130px;line-height:1.3;font-size:15px}
+#tm .btn{padding:8px 13px;background:#4b2f53}#tm.al{background:#b51d16}#tm.al .btn{background:#7d110c}
+#to{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:10;background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 16px;display:flex;gap:12px;align-items:center;width:max-content;max-width:92vw}
+#to button{border:0;background:none;font-weight:800;text-decoration:underline}
+summary{cursor:pointer;font-weight:800;padding:10px 0}
+@media(max-width:760px){.hero .w,.top,.two{grid-template-columns:minmax(0,1fr)}.hero .w{gap:0}.day{min-height:220px;margin-inline:clamp(-40px,-4vw,-16px)}.hero .txt{padding-bottom:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.card h3{font-size:17px}.fil .cnt{margin-left:0;width:100%}.tag{position:static;display:inline-block;margin-top:8px}nav a{padding-inline:10px}#tm .n{flex:1 0 100%;order:-1}#tm b{margin-right:auto}#to{bottom:112px}body{padding-bottom:140px}}
+@media(prefers-reduced-motion:no-preference){.card img{transition:transform .2s}.card a:hover img{transform:scale(1.015)}}
+</style></head><body>
+<nav aria-label="Sezioni"><div class="w"><a href="#ricette">Ricette</a><a href="#tabelle">Tabelle</a><a href="#spesa">Spesa <span id="nsp"></span></a><a href="#guida">Guida</a></div></nav>
+<main>
+<section id="v-ricette">
+ <div class="hero"><div class="w"><div class="txt"><h1>Ricettario Max Pro</h1><p><span id="tot">277</span> ricette per la Ninja Air Fryer Max Pro da 6,2 litri, con funzione, gradi e minuti già pronti.</p>
+ <input id="q" type="search" aria-label="Cerca per piatto o ingredienti" placeholder="Piatto o ingredienti, es. pollo limone"></div>
+ <a class="day" id="day" href="#ricette"></a></div></div>
+ <div class="w bar"><div class="chips" id="cats" role="group" aria-label="Categorie"></div>
+ <div class="lv" id="lv" role="group" aria-label="Impegno"></div>
+ <div class="fil"><select id="fn" aria-label="Funzione"><option value="">Tutte le funzioni</option></select>
+ <select id="mt" aria-label="Tempo totale"><option value="">Qualsiasi durata</option><option value="15">Entro 15 minuti</option><option value="30">Entro 30 minuti</option><option value="45">Entro 45 minuti</option><option value="60">Entro 1 ora</option></select>
+ <select id="rg" aria-label="Regione" hidden><option value="">Tutte le regioni</option></select>
+ <button class="btn g" id="idea">Dammi un'idea</button><span class="cnt" id="cnt" aria-live="polite"></span></div>
+ <p class="note" id="lvn" hidden></p>
+ <p class="note" id="lin" hidden>Ricette semplici con poco olio, senza frittura né impanature. Non sono indicazioni dietetiche: i valori nutrizionali non sono calcolati.</p>
+ <div class="grid" id="grid"><p>Carico le ricette…</p></div></div>
+</section>
+<section id="v-r" class="w" hidden></section>
+<section id="v-tabelle" class="w" hidden><h2>Tabelle di cottura Ninja</h2><p>Tempi ufficiali del ricettario AF180EU. Usali come guida e controlla spesso il cibo. Tocca i minuti per avviare il timer sul valore più basso.</p>
+ <input id="tq" class="in" type="search" aria-label="Cerca nelle tabelle" placeholder="Cerca un alimento" style="width:100%;max-width:420px"><div id="tabs"></div></section>
+<section id="v-spesa" class="w" hidden><h2>Lista della spesa</h2><form id="sf" class="row"><input id="sn" class="in" style="flex:1 1 200px" aria-label="Aggiungi alla lista" placeholder="Aggiungi qualcosa" autocomplete="off"><button class="btn">Aggiungi</button></form>
+ <div id="sl" style="margin:14px 0"></div><div class="row"><button class="btn g" id="sc">Copia la lista</button><button class="btn g" id="sd">Togli i comprati</button></div></section>
+<section id="v-guida" class="w" hidden>
+ <h2>Dal forno alla friggitrice</h2><p>Ninja consiglia di abbassare la temperatura di 10 °C e di controllare spesso. Scegli Roast o Bake.</p>
+ <div class="row"><label for="fo">Ricetta da forno a</label><input id="fo" class="in" type="number" inputmode="numeric" value="180" min="100" max="260" step="5" style="width:100px"><span>°C: imposta</span><b id="fr" style="font:600 30px Oxanium,monospace">170 °C</b></div>
+ <h2>Le sei funzioni</h2><div class="g6" id="fg"></div>
+ <h2>Regole che cambiano il risultato</h2><div class="g6">
+ <div><h3>Preriscalda 3 minuti</h3><p>Fallo con il timer della macchina, prima di inserire il cibo.</p></div>
+ <div><h3>Un solo strato</h3><p>Se gli ingredienti si sovrappongono, scuotili a metà cottura. Meglio due infornate che un cestello pieno.</p></div>
+ <div><h3>Olio sulle verdure fresche</h3><p>Almeno un cucchiaio per verdure e patate. Lo spray aiuta a dorare in modo uniforme.</p></div>
+ <div><h3>Patate in ammollo</h3><p>Trenta minuti in acqua fredda, poi asciugale bene: togli l'amido e diventano croccanti.</p></div>
+ <div><h3>Farina, uovo, pangrattato</h3><p>In quest'ordine, premendo bene. La ventola è forte e soffia via la panatura che non aderisce.</p></div>
+ <div><h3>Ferma le cose leggere</h3><p>Usa gli stuzzicadenti per toast e panini. Carta forno solo con il cibo sopra.</p></div>
+ <div><h3>Piastra bassa o alta</h3><p>Bassa per quasi tutto. Alta quando serve avvicinare il cibo al calore. Con una teglia puoi toglierla.</p></div>
+ <div><h3>Teglie e stampi</h3><p>Misura l'interno del cestello prima di comprarli e lascia spazio per far girare l'aria.</p></div>
+ <div><h3>Dosi diverse</h3><p>Con meno cibo riduci i tempi, con più cibo allungali. Puoi correggere tempo e gradi anche durante la cottura.</p></div></div>
+ <h2>Calore al cuore</h2><p>Un termometro a lettura istantanea toglie ogni dubbio.</p><table style="max-width:560px"><tbody><tr><td>Pollo, tacchino, anatra</td><td><b>75 °C</b></td></tr><tr><td>Macinati, polpette, salsicce</td><td><b>72 °C</b></td></tr><tr><td>Maiale intero</td><td><b>70 °C</b></td></tr><tr><td>Pesce</td><td><b>63 °C</b></td></tr><tr><td>Roast beef, cottura media</td><td><b>57 °C</b></td></tr></tbody></table>
+ <h2>Pulizia e problemi</h2><div class="g6">
+ <div><h3>Dopo ogni uso</h3><p>Stacca la spina. Vaschetta e piastra vanno anche in lavastoviglie. L'unità principale si pulisce solo con un panno umido.</p></div>
+ <div><h3>Residui attaccati</h3><p>Lascia vaschetta e piastra in acqua tiepida e sapone. Niente spugne abrasive.</p></div>
+ <div><h3>Schermo nero</h3><p>È in standby dopo 10 minuti senza comandi. Premi il pulsante di accensione.</p></div>
+ <div><h3>Compare "E"</h3><p>L'unità non funziona correttamente. Il manuale indica l'assistenza Ninja al numero 800 961 655.</p></div>
+ <div><h3>Spazio intorno</h3><p>Tieni 15 cm liberi sopra e ai lati per far uscire l'aria calda.</p></div>
+ <div><h3>Pausa</h3><p>Estrai la vaschetta e il conto si ferma da solo. START/STOP invece azzera il timer.</p></div></div>
+ <h2>Da dove vengono ricette e foto</h2>
+ <p>App personale, non realizzata né approvata da Ninja. Le 15 ricette con l'etichetta "Ricettario Ninja" riprendono dosi, tempi e gradi del <a href="https://static.qvc.it/p/media/temp/manuali/811210_ricettario.pdf">ricettario ufficiale AF180EU</a>, riscritte con parole nostre. I consigli d'uso vengono dal <a href="https://manuals.coolblue.nl/5c/ninja-af180eu.pdf">manuale AF180EU</a>.</p>
+ <p>I piatti regionali sono adattati alla friggitrice ad aria: dosi e passaggi non sempre coincidono con la ricetta tradizionale.</p>
+ <p>Le altre ricette sono state scritte per questa app partendo dalle tabelle ufficiali e non sono state provate una per una: la prima volta controlla qualche minuto prima. Le foto sono illustrative, di autori Flickr con licenza <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, ritagliate e ridimensionate.</p>
+ <details><summary>Autori delle foto</summary><div id="cred" class="note"></div></details>
+</section>
+</main>
+<div id="tm" hidden><div class="w"><b id="tt" role="timer"></b><div class="n" id="tn" aria-live="polite"></div><button class="btn" id="tp">Pausa</button><button class="btn" id="t1">+1 min</button><button class="btn" id="tx">Chiudi</button></div></div>
+<div id="to" role="status" hidden></div>
+<script>{
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),N=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const F={X:['Max Crisp','240 °C fissi, non regolabili. Per surgelati come patatine e crocchette e per dare il colpo finale di croccantezza.'],A:['Air Fry','Fino a 210 °C. Per fritti leggeri, verdure, pollo e pesce. Usa sempre la piastra.'],R:['Roast','Fino a 210 °C. Per arrosti, carni intere e patate.'],B:['Bake','Fino a 210 °C. Per dolci, pane, lasagne e gratin. Con una teglia la piastra non serve.'],H:['Reheat','Fino a 210 °C. Riscalda gli avanzi e ridà la crosticina.'],D:['Dehydrate','Temperature basse per ore. Un primo strato sul fondo, un secondo sulla piastra, senza sovrapporre.']};
+const C={S:'Sfizi e patate',V:'Verdure',P:'Pollo e volatili',C:'Carne',F:'Pesce',U:'Primi e uova',L:'Pane e torte salate',D:'Dolci',N:'Snack ed essiccati'};
+const T=[['Verdure fresche, Air Fry','A',`Asparagi|250 g, interi|2 cucchiaini|200|6-8
+Barbabietole|1 kg, intere|no|200|45-60
+Broccoli|400 g, cimette da 2,5 cm|1 cucchiaio|200|13-16
+Carote|1 kg, pezzi da 1,5 cm|1 cucchiaio|200|20-24
+Cavoletti di Bruxelles|1 kg, a metà|1 cucchiaio|200|18-22
+Cavolfiore|900 g, cimette da 2,5 cm|2 cucchiai|200|20-24
+Cavolo nero|200 g, senza gambi|no|150|8-10
+Fagiolini|400 g, spuntati|1 cucchiaio|200|12-14
+Funghi|300 g, in quarti|1 cucchiaio|200|10-12
+Pannocchie|4 intere, senza foglie|1 cucchiaio|200|12-15
+Patate a spicchi|1 kg, da 2,5 cm|1 cucchiaio|200|20-25
+Patate intere|4 da 185-250 g, bucate 3 volte|no|200|35-40
+Patate dolci a pezzi|1 kg, da 2,5 cm|1 cucchiaio|200|20-24
+Patate dolci intere|4 da 185-250 g, bucate 3 volte|no|200|30-35
+Peperoni|4 interi (600 g)|no|200|26-30
+Zucca gialla|1 kg, pezzi da 2,5 cm|1 cucchiaio|200|23-26
+Zucchine|1 kg, pezzi da 2,5 cm|1 cucchiaio|200|18-20`],['Carne e pesce, Air Fry','A',`Alette di pollo|1 kg|1 cucchiaio|200|22-26
+Petti di pollo|4 da 200 g|spennella|190|20-22
+Sovracosce con osso|1 kg|spennella|200|22-28
+Sovracosce disossate|1 kg, senza pelle|spennella|200|22-26
+Hamburger|4 da 120-130 g, spessi 2,5 cm|no|190|8-10
+Bistecche|2 da 230 g|no|200|6-10
+Braciole di maiale con osso|2 da 250 g|spennella|190|14-17
+Braciole di maiale disossate|4 da 100 g|spennella|190|10-14
+Filetto di maiale|2 da 350-500 g|spennella|190|25-30
+Pancetta|4 fettine|no|200|8-10
+Salsicce|6 (300 g)|no|200|8-10
+Filetti di salmone|4 da 130 g|spennella|200|8-10
+Gamberi|16 grandi, sgusciati|1 cucchiaio|200|9-11
+Tortini di pesce|2 da 145 g|no|200|12-15`],['Patatine e surgelati, Air Fry','A',`Patatine fresche da 1 cm|500 g, 30 minuti in ammollo|1-3 cucchiai|200|20-22
+Patatine fresche da 2 cm|500 g, 30 minuti in ammollo|1-3 cucchiai|200|14-18
+Patatine fritte surgelate|500 g|no|180|20
+Patatine spesse surgelate|500 g|no|200|20
+Patatine a bastoncino surgelate|500 g|no|200|18
+Patatine con buccia surgelate|500 g|no|200|18-20
+Patatine ondulate surgelate|500 g|no|210|18-20
+Patatine a spirale surgelate|700 g|no|210|18-20
+Patatine rustiche surgelate|700 g|no|220|22
+Patate a spicchi surgelate|650 g|no|190|20
+Patate dolci fritte surgelate|500 g|no|190|20
+Hash brown surgelati|625 g|no|180|20
+Anelli di cipolla surgelati|300 g|no|180|12
+Bastoncini di pesce surgelati|10 (280 g)|no|200|8-10
+Filetti di pesce surgelati|4 (440 g)|no|200|14-16
+Crocchette di pollo surgelate|695 g|no|200|20-22
+Funghi panati surgelati|300 g|no|190|15-18`,'Due valori del ricettario lasciano dubbi. Indica 220 °C per le patatine rustiche, ma il manuale dice che Air Fry arriva a 210 °C. Dà anche meno minuti alle patatine da 2 cm che a quelle da 1 cm: assaggiane una prima di toglierle.'],['Surgelati, Max Crisp','X',`Crocchette di pollo surgelate|circa 400 g|no|240|9
+Alette di pollo surgelate|1 kg|1 cucchiaio|240|22-25`],['Arrosti, Roast','R',`Pollo intero|1,6 kg, gira a metà|spennella|190|45
+Arrosto di manzo|1,3 kg di girello, gira a metà|spennella|160|50-55
+Lonza di maiale|1,5 kg disossata, gira a metà|spennella|190|60
+Mezzo cosciotto di agnello|1,2 kg, gira a metà|spennella|170|40-45
+Spalla d'agnello|1,3 kg, gira a metà|spennella|170|50`],['Essiccazione, Dehydrate','D',`Ananas|fette da 3 mm a 1,25 cm|no|60|6-8 h
+Asparagi|pezzi da 2,5 cm, scottati|no|60|6-8 h
+Banane|fette da 3 mm|no|60|8-10 h
+Barbabietole|fette da 3 mm|no|60|6-8 h
+Erbe aromatiche|senza gambi, asciutte|no|60|4 h
+Fragole|a metà o fette da 1,25 cm|no|60|6-8 h
+Funghi|puliti con una spazzola|no|60|6-8 h
+Mango|fette da 3 mm|no|60|6-8 h
+Melanzana|fette da 3 mm, scottate|no|60|6-8 h
+Mele|fette da 3 mm, in acqua e limone|no|60|7-8 h
+Pomodori|fette da 3 mm|no|60|6-8 h
+Zenzero|fette da 3 mm|no|60|6 h
+Manzo, pollo, tacchino|fette da 6 mm, marinate una notte|no|70|5-7 h
+Salmone|fette da 6 mm, marinato una notte|no|70|3-5 h`,'Per la sicurezza alimentare, scalda carne e pesce fino alla temperatura al cuore indicata nella Guida prima di essiccarli.']];
+let R=[],by={},H={q:'',c:'',fn:'',mt:'',rg:'',lv:'',por:{},chk:{}},scroll=0,view='';
+const LS={g(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+/* dati personali: db quando c'è, altrimenti solo questo dispositivo */
+let D=LS.g('mp-d',{}),col=null,q={};
+const save=()=>LS.s('mp-d',D);
+async function push(id){if(!col||q[id])return;q[id]=1;let sent;
+ try{do{sent=JSON.stringify(D[id]);const o=JSON.parse(sent||'{"x":1}');delete o.p;await (o.x?col.doc(id).delete():col.doc(id).set(o))}while(JSON.stringify(D[id])!==sent);
+  if(D[id]?.x)delete D[id];else if(D[id])delete D[id].p;save()}catch{}q[id]=0}
+const put=(id,o)=>{D[id]={...o,p:1};save();push(id);mine()},del=id=>{D[id]={x:1,p:1};save();push(id);mine()};
+const has=id=>D[id]&&!D[id].x,isF=s=>has('f-'+s);
+(async()=>{try{const db=await window.claude?.use('db'),u=await window.claude?.use('user'),id=db&&u&&await u.id();if(!id)return;
+ col=db.collection('data/users/'+id);
+ col.onSnapshot(s=>{if(s.metadata?.fromCache)return;const n={};s.docs.forEach(d=>n[d.id]={...d.data()});for(const k in D)if(D[k].p)n[k]=D[k];D=n;save();mine();for(const k in D)if(D[k].p)push(k)},()=>{})}catch{}})();
+function mine(){document.querySelectorAll('.fav').forEach(b=>b.setAttribute('aria-pressed',!!isF(b.dataset.f)));if(H.c=='*'&&view=='ricette')list();shop();const n=$('nota');if(n&&n!==document.activeElement)n.value=has('n-'+n.dataset.r)?D['n-'+n.dataset.r].v:''}
+let tot;function toast(m,u){clearTimeout(tot);$('to').innerHTML=`<span>${e(m)}</span>`+(u?'<button>Annulla</button>':'');$('to').hidden=false;if(u)$('to').querySelector('button').onclick=()=>{u();$('to').hidden=true};tot=setTimeout(()=>$('to').hidden=true,5000)}
+const cook=r=>r.f.reduce((a,f)=>a+f[2],0),all=r=>cook(r)+r.p[0]+r.p[1],dur=m=>m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+m%60+' min':'');
+const heart='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S3.5 15.4 3.5 9.3A4.6 4.6 0 0 1 12 6.8a4.6 4.6 0 0 1 8.5 2.5c0 6.1-8.5 11.2-8.5 11.2z"/></svg>';
+const favB=r=>`<button class="fav" data-f="${r.id}" aria-pressed="${!!isF(r.id)}" aria-label="Preferita: ${e(r.t)}">${heart}</button>`;
+const LV=[['','Tutte',r=>1,''],['v','Veloci',r=>r.ve,'Pronte in 25 minuti al massimo, tra preparazione e cottura. Le più rapide sono in cima.'],['f','Facili',r=>r.fa,'Al massimo 10 minuti di lavoro e pochi passaggi. La cottura può essere più lunga, ma fa tutto la friggitrice.'],['e','Più elaborate',r=>!r.ve&&!r.fa,'Servono più lavoro, più ingredienti o tempi di riposo.']];
+const pronta=r=>r.p[1]>=360?`Una notte di riposo + ${dur(r.m-r.p[1])}`:`${r.b?'Prima infornata':'Pronta'} in ${dur(r.m)}`,liv=r=>[r.ve&&'Veloce',r.fa&&'Facile'].filter(Boolean).join(' e ').replace(' e F',' e f')||'Più elaborata';
+function list(){const w=N(H.q).split(/\s+/).filter(Boolean);
+ const B=R.filter(r=>(!H.c||(H.c=='*'?isF(r.id):H.c=='!'?r.o:H.c=='~'?r.li:H.c=='^'?r.rg&&(!H.rg||r.rg==H.rg):r.c==H.c))&&(!H.fn||r.f.some(f=>f[0]==H.fn))&&(!H.mt||r.m<=+H.mt)&&w.every(x=>r.z.includes(x))),lv=LV.find(x=>x[0]==H.lv)||LV[0],L=B.filter(lv[2]);if(H.lv=='v')L.sort((a,b)=>a.m-b.m);
+ $('lv').innerHTML=LV.map(x=>`<button data-l="${x[0]}" aria-pressed="${x==lv}">${x[1]} <small>${B.filter(x[2]).length}</small></button>`).join('');$('lvn').textContent=lv[3];$('lvn').hidden=!lv[3];
+ $('rg').hidden=H.c!='^';$('lin').hidden=H.c!='~';
+ $('cnt').textContent=L.length==1?'1 ricetta':L.length+' ricette';
+ $('grid').innerHTML=L.map(r=>`<article class="card"><a href="#r-${r.id}"><img loading="lazy" src="i/${r.g}.jpg" alt="" width="800" height="600">${r.o?'<span class="tag">Ricettario Ninja</span>':''}<h3>${e(r.t)}</h3><small>${r.f.map(f=>F[f[0]][0]+(f[0]=='X'?'':' '+f[1]+' °C')).join(' + ')}, ${dur(cook(r))}${r.rg?'<br>'+r.rg:''}</small><small class="pr"><b>${pronta(r)}</b>${liv(r)}</small></a>${favB(r)}</article>`).join('')||`<div class="box" style="grid-column:1/-1"><p>${H.c=='*'&&!Object.keys(D).some(k=>k[0]=='f'&&has(k))?'Non hai ancora preferiti. Tocca il cuore su una ricetta per ritrovarla qui.':'Nessuna ricetta con questi filtri. Prova con meno parole o cambia categoria.'}</p><button class="btn" id="rs">Mostra tutte</button></div>`;
+ if($('rs'))$('rs').onclick=()=>{Object.assign(H,{q:'',c:'',fn:'',mt:'',rg:'',lv:''});sync();list()}}
+function sync(){$('q').value=H.q;$('fn').value=H.fn;$('mt').value=H.mt;$('rg').value=H.rg;$('cats').innerHTML=[['','Tutte'],['*','Preferite'],['~','Light'],['^','Regionali'],['!','Ricettario Ninja'],...Object.entries(C)].map(([k,v])=>`<button data-c="${k}" aria-pressed="${H.c==k}">${v}</button>`).join('')}
+function day(r){$('day').href='#r-'+r.id;$('day').innerHTML=`<img src="i/${r.g}.jpg" alt=""><span>Oggi prova<b>${e(r.t)}</b></span>`}
+const PL=Object.fromEntries('cucchiaio cucchiai,cucchiaino cucchiaini,uovo uova,limone limoni,spicchio spicchi,cipolla cipolle,fetta fette,rametto rametti,mazzetto mazzetti,mazzo mazzi,peperone peperoni,rotolo rotoli,bustina bustine,pizzico pizzichi,zucchina zucchine,melanzana melanzane,cetriolo cetrioli,tuorlo tuorli,albume albumi,pomodoro pomodori,arancia arance,filetto filetti,carré carré,pollo polli,mezza mezze,peperoncino peperoncini,mela mele,intero interi,cipollotto cipollotti,carota carote,banana banane,pera pere,costa coste,cavolfiore cavolfiori,foglia foglie'.split(',').map(x=>x.split(' '))),SG=Object.fromEntries(Object.entries(PL).map(a=>a.reverse()));
+const AD=Object.fromEntries('piccola piccole,rossa rosse,rosso rossi,giallo gialli,grande grandi,intero interi,sbattuto sbattute,fresco freschi,grattugiata grattugiate'.split(',').map(x=>x.split(' '))),AS=Object.fromEntries(Object.entries(AD).map(a=>a.reverse()));
+function sc(s,k){return s.replace(/^(\d+(?:,\d+)?) (\S+)( \S+)?/,(m,n,a,b='')=>{let v=parseFloat(n.replace(',','.'))*k;v=v>=20?Math.round(v/5)*5:v>=10?Math.round(v):Math.round(v*4)/4||.25;const w=Math.floor(v),f={.25:'¼',.5:'½',.75:'¾'}[v-w]||'',one=v<=1,M=one?SG:PL,c=a.replace(/,$/,''),cm=a.slice(c.length);
+ const a2=(M[c]||c)+cm,b1=b.trim(),b2=(c in PL||c in SG)&&!/cucch/.test(c)?((one?AS:AD)[b1]||b1):b1;return (w?w:'')+(f||(w?'':'0'))+' '+a2+(b1?' '+b2:'')})}
+function recipe(r){const n=H.por[r.id]||r.n,k=n/r.n,ch=H.chk[r.id]||(H.chk[r.id]={});
+ const ing=()=>r.i.map(x=>sc(x,(H.por[r.id]||r.n)/r.n));
+ $('v-r').innerHTML=`<p style="margin:14px 0 0"><a href="#ricette">Torna alle ricette</a></p><div class="top"><img src="i/${r.g}.jpg" alt="${e(r.t)}, foto illustrativa"><div><h1>${e(r.t)}</h1><p>${C[r.c]}${r.li?', light':''}${r.rg?'. Piatto tipico: '+r.rg:''}. ${r.o?'Dal ricettario Ninja AF180EU.':'Tempi indicativi basati sulle tabelle Ninja: la prima volta controlla prima.'}</p><p><b>${dur(r.p[0])}</b> di preparazione${r.p[1]?`, <b>${r.p[1]>=360?'una notte':dur(r.p[1])}</b> di riposo`:''}, <b>${dur(cook(r))}</b> di cottura${r.b?' per ogni infornata':''}. ${liv(r)}.</p>
+ ${r.f.map((f,j)=>`<div class="panel"><div class="fun">${Object.entries(F).map(([a,b])=>a==f[0]?`<b>${b[0]}</b>`:`<span>${b[0]}</span>`).join('')}</div><div class="lcd"><div>${f[1]}°<small>${f[0]=='X'?'fissi':'TEMP'}</small></div><div>${String(Math.floor(f[2]/60)).padStart(2,0)}:${String(f[2]%60).padStart(2,0)}<small>TIME</small></div></div><button class="btn y" data-t="${j}">Avvia timer${r.f.length>1?', fase '+(j+1):''}</button></div>`).join('')}
+ <div class="row"><button class="btn g" id="bf">${isF(r.id)?'Togli dai preferiti':'Salva nei preferiti'}</button></div></div></div>
+ <div class="two"><div><h2>Ingredienti</h2><div class="step"><button class="btn g" id="pm" aria-label="Meno">−</button><b>${n} ${e(n==1?(r.u=='porzioni'?'porzione':r.u=='pezzi'?'pezzo':r.u):r.u)}</b><button class="btn g" id="pp" aria-label="Più">+</button></div>
+ <ul class="ing">${ing().map((x,j)=>`<li><label><input type="checkbox" data-i="${j}" ${ch[j]?'checked':''}><span>${e(x)}</span></label></li>`).join('')}</ul>${k!=1?'<p class="note">Le quantità tra parentesi e nei passaggi restano quelle originali. Cambiano anche i tempi: con più cibo cuoci in più riprese.</p>':''}<button class="btn" id="bs">Aggiungi alla spesa</button></div>
+ <div><h2>Preparazione</h2><ol class="st">${r.s.map(x=>`<li>${e(x)}</li>`).join('')}</ol>${r.k?`<div class="box"><p><b>Al cuore: ${r.k} °C.</b> ${/Pesce/.test(C[r.c])?'Se non hai il termometro, la polpa deve sfaldarsi ed essere opaca.':'Verifica con un termometro nella parte più spessa.'}</p></div>`:''}${r.tip?`<div class="box"><p>${e(r.tip)}</p></div>`:''}
+ <h2>Le tue note</h2><textarea id="nota" data-r="${r.id}" aria-label="Le tue note" placeholder="Es. la prossima volta 2 minuti in meno"></textarea></div></div>
+ <p class="note" style="margin-top:24px">Foto di <a href="${e(/^https:/.test(r.l)?r.l:'#')}">${e(r.a)}</a>, <a href="${r.lic}">CC BY 2.0</a>, ritagliata.</p>`;
+ mine();
+ $('v-r').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const f=r.f[b.dataset.t];go(r.t+', '+F[f[0]][0]+' '+f[1]+' °C',f[2],f[3])});
+ $('v-r').querySelectorAll('[data-i]').forEach(b=>b.onchange=()=>ch[b.dataset.i]=b.checked);
+ const p=d=>{H.por[r.id]=Math.max(1,Math.min(40,n+d));const y=scrollY;recipe(r);scrollTo(0,y);$(d>0?'pp':'pm').focus()};$('pm').onclick=()=>p(-1);$('pp').onclick=()=>p(1);
+ $('bf').onclick=()=>{isF(r.id)?del('f-'+r.id):put('f-'+r.id,{t:'f'});$('bf').textContent=isF(r.id)?'Togli dai preferiti':'Salva nei preferiti'};
+ $('bs').onclick=()=>{const ids=ing().filter((x,j)=>!ch[j]).map((x,j)=>{const id='s-'+Date.now().toString(36)+j+Math.random().toString(36).slice(2,6);put(id,{t:'s',v:x,r:r.t,d:0,o:Date.now()+j});return id});toast(ids.length?ids.length+' ingredienti aggiunti alla spesa':'Hai già spuntato tutto',ids.length?()=>ids.forEach(del):0)};
+ let nt;const sv=()=>{clearTimeout(nt);nt=0;const v=no.value.trim(),id='n-'+r.id;v?put(id,{t:'n',v:no.value}):has(id)&&del(id)},no=$('nota');no.oninput=()=>{clearTimeout(nt);nt=setTimeout(sv,700)};no.onblur=()=>nt&&sv()}
+function shop(){const L=Object.entries(D).filter(([k,v])=>k[0]=='s'&&!v.x).sort((a,b)=>a[1].o-b[1].o),n=L.filter(x=>!x[1].d).length;$('nsp').textContent=n?`(${n})`:'';
+ $('sl').innerHTML=L.map(([k,v])=>`<div class="li"><label><input type="checkbox" data-k="${e(k)}" ${v.d?'checked':''}><span>${e(v.v)}${v.r?`<small>${e(v.r)}</small>`:''}</span></label><button class="x" data-x="${e(k)}" aria-label="Togli ${e(v.v)}">×</button></div>`).join('')||'<p>La lista è vuota. Apri una ricetta e tocca "Aggiungi alla spesa".</p>';$('sc').hidden=$('sd').hidden=!L.length}
+$('sl').onchange=x=>{const k=x.target.dataset.k;if(k)put(k,{...D[k],d:x.target.checked?1:0})};
+$('sl').onclick=x=>{const k=x.target.dataset.x;if(k){const o=D[k];del(k);toast('Tolto dalla lista',()=>put(k,o))}};
+$('sf').onsubmit=x=>{x.preventDefault();const v=$('sn').value.trim();if(!v)return;put('s-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),{t:'s',v,r:'',d:0,o:Date.now()});$('sn').value=''};
+$('sd').onclick=()=>{const L=Object.entries(D).filter(([k,v])=>k[0]=='s'&&!v.x&&v.d);L.forEach(([k])=>del(k));toast(L.length?L.length+' voci tolte':'Nessuna voce spuntata',L.length?()=>L.forEach(([k,v])=>put(k,v)):0)};
+$('sc').onclick=async()=>{const t=Object.entries(D).filter(([k,v])=>k[0]=='s'&&!v.x&&!v.d).sort((a,b)=>a[1].o-b[1].o).map(x=>'- '+x[1].v).join('\n');try{await navigator.clipboard.writeText(t);toast('Lista copiata')}catch{toast('Il browser non permette la copia')}};
+function tabs(){const w=N($('tq').value.trim());$('tabs').innerHTML=T.map(([h,f,d,n])=>{const L=d.split('\n').map(x=>x.split('|')).filter(x=>N(x[0]).includes(w));return L.length?`<h2>${h}</h2>${n?`<p class="note">${n}</p>`:''}<table><thead><tr><th>Alimento</th><th>Olio</th><th>Gradi</th><th>Tempo</th></tr></thead><tbody>${L.map(x=>`<tr><td><b>${x[0]}</b><small>${x[1]}</small></td><td>${x[2]}</td><td>${x[3]}°</td><td><button data-n="${e(x[0]+', '+F[f][0]+' '+x[3]+' °C')}" data-m="${parseInt(x[4])*(/h/.test(x[4])?60:1)}">${/h/.test(x[4])?x[4]:x[4]+' min'}</button></td></tr>`).join('')}</tbody></table>`:''}).join('')||'<p style="margin-top:20px">Nessun alimento trovato nelle tabelle.</p>'}
+$('tq').oninput=tabs;$('tabs').onclick=x=>{const b=x.target.closest('[data-m]');if(b){const m=+b.dataset.m;go(b.dataset.n,m,m>=6&&m<=60?[Math.round(m/2)]:[])}};
+/* timer */
+let t=LS.g('mp-t',null),ac,al='';
+function beep(n){try{for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain(),a=ac.currentTime+i*.45;o.frequency.value=880;o.connect(g).connect(ac.destination);g.gain.setValueAtTime(.3,a);g.gain.exponentialRampToValueAtTime(.001,a+.35);o.start(a);o.stop(a+.36)}}catch{}}
+function go(n,m,s){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch{}const old=t&&t.end>Date.now()?t:null;t={n,tot:m*6e4,end:Date.now()+m*6e4,s:s.map(x=>(m-x)*6e4),pa:0};al='';LS.s('mp-t',t);tick();toast(old?'Nuovo timer avviato al posto del precedente':'Timer avviato. Tieni aperta questa pagina per sentire il segnale.',old?()=>{t=old;LS.s('mp-t',t);tick()}:0)}
+function tick(){$('tm').hidden=!t;if(!t)return;const l=t.pa||t.end-Date.now(),s=Math.max(0,Math.ceil(l/1000)),h=Math.floor(s/3600);
+ $('tt').textContent=(h?h+':':'')+String(Math.floor(s%3600/60)).padStart(2,0)+':'+String(s%60).padStart(2,0);
+ if(!t.pa&&t.s.length&&l<=t.s[0]){t.s=t.s.filter(x=>x<l);LS.s('mp-t',t);if(l>0){al='Scuoti o gira adesso. ';beep(3);setTimeout(()=>{if(!t||!t.done)al=''},25000)}}
+ if(l<=0&&!t.done){t.done=1;LS.s('mp-t',t);beep(6)}if(t.done)al='Pronto! ';
+ const m=al+t.n;if($('tn').textContent!=m)$('tn').textContent=m;$('tm').classList.toggle('al',!!al);$('tp').hidden=!!t.done;$('tp').textContent=t.pa?'Riprendi':'Pausa'}
+setInterval(tick,500);
+$('tp').onclick=()=>{if(t.pa){t.end=Date.now()+t.pa;t.pa=0}else t.pa=Math.max(1,t.end-Date.now());LS.s('mp-t',t);tick()};
+$('t1').onclick=()=>{if(t.pa)t.pa+=6e4;else t.end=Math.max(t.end,Date.now())+6e4;t.done=0;al='';LS.s('mp-t',t);tick()};
+$('tx').onclick=()=>{const o=t;t=null;al='';LS.s('mp-t',null);tick();if(!o.done)toast('Timer chiuso',()=>{t=o;LS.s('mp-t',t);tick()})};
+/* navigazione */
+function route(){const h=location.hash.slice(1),r=h.startsWith('r-')&&by[h.slice(2)],v=r?'r':['tabelle','spesa','guida'].includes(h)?h:'ricette';
+ if(view=='ricette'&&v!='ricette')scroll=scrollY;
+ for(const x of['ricette','r','tabelle','spesa','guida'])$('v-'+x).hidden=x!=v;
+ document.querySelectorAll('nav a').forEach(a=>{const o=a.hash=='#'+(v=='r'?'ricette':v);a.classList.toggle('on',o);o?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ if(r)recipe(r);if(v=='ricette'&&view&&R.length)list();view=v;scrollTo(0,v=='ricette'?scroll:0)}
+addEventListener('hashchange',route);
+document.addEventListener('click',x=>{const b=x.target.closest('.fav');if(b){const id='f-'+b.dataset.f;has(id)?del(id):put(id,{t:'f'})}});
+$('cats').onclick=x=>{const b=x.target.closest('button');if(b){H.c=b.dataset.c;$('cats').querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',y==b));list()}};
+$('lv').onclick=x=>{const b=x.target.closest('button');if(b){H.lv=b.dataset.l;list();$('lv').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+$('q').oninput=()=>{H.q=$('q').value;list()};$('fn').onchange=()=>{H.fn=$('fn').value;list()};$('mt').onchange=()=>{H.mt=$('mt').value;list()};$('rg').onchange=()=>{H.rg=$('rg').value;list()};
+$('q').onkeydown=x=>{if(x.key=='Enter'){$('q').blur();$('cats').scrollIntoView()}};
+$('idea').onclick=()=>{const L=[...$('grid').querySelectorAll('.card>a')];if(L.length)location.hash=L[Math.floor(Math.random()*L.length)].hash};
+$('fo').oninput=()=>{const v=+$('fo').value-10;$('fr').textContent=v>0?Math.min(210,v)+' °C'+(v>210?' (massimo)':''):''};
+$('fn').innerHTML+=['A','X','R','B','D'].map(k=>`<option value="${k}">${F[k][0]}</option>`).join('');
+$('fg').innerHTML=Object.values(F).map(f=>`<div><h3>${f[0]}</h3><p>${f[1]}</p></div>`).join('');
+sync();tabs();shop();tick();
+async function start(d){if(d&&d.H)Object.assign(H,d.H);
+ try{const x=await fetch('ricette.json');if(!x.ok)throw 0;R=await x.json()}catch{$('grid').innerHTML='<p>Non riesco a caricare le ricette. Controlla la connessione e ricarica la pagina.</p>';return}
+ for(const r of R){by[r.id]=r;r.z=N(r.t+' '+r.i.join(' ')+' '+C[r.c]+(r.li?' light':'')+(r.ve?' veloce':'')+(r.fa?' facile':'')+' '+(r.rg?'regionale '+r.rg:'')+' '+r.f.map(f=>F[f[0]][0]).join(' '))}
+ $('rg').innerHTML+=[...new Set(R.map(r=>r.rg).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'it')).map(x=>`<option>${x}</option>`).join('');
+ $('tot').textContent=R.length;const g=new Date();day(R[((g.getFullYear()*372+g.getMonth()*31+g.getDate())*37+53)%R.length]);
+ $('cred').innerHTML=R.map(r=>`<a href="${e(/^https:/.test(r.l)?r.l:'#')}">${e(r.t)}</a>: ${e(r.a)}`).join('<br>');
+ sync();list();route()}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({H}));hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
